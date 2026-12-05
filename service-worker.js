@@ -1,5 +1,5 @@
 /* LogiAcademy service worker (single-file build) */
-const VERSION = '2026-11-26-MjY2MjAy';
+const VERSION = '2026-12-05-MjY2OTQ2';
 const CACHE = 'logiacademy-' + VERSION;
 const CORE = ["./","index.html","studio.html","offline.html","manifest.json","favicon.svg","favicon-32.png","apple-touch-icon.png","icon-192.png","icon-512.png","icon-maskable-192.png","icon-maskable-512.png"];
 self.addEventListener('install', (e) => { e.waitUntil((async () => { const c = await caches.open(CACHE); await c.addAll(CORE); if (!self.registration.active) self.skipWaiting(); })()); });
